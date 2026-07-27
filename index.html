@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlowMuse | Beauty Store</title>
+<link rel="stylesheet" href="style.css">
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- HEADER -->
+<header>
+<div class="logo">
+<i class="fa-solid fa-spa"></i>
+<h2>GlowMuse</h2>
+</div>
+<div class="search-box">
+<input 
+type="text"
+id="search"
+placeholder="Search products...">
+<i class="fa-solid fa-magnifying-glass"></i>
+</div>
+<div class="cart-icon">
+<i class="fa-solid fa-bag-shopping"></i>
+<span id="cart-count">0</span>
+</div>
+</header>
+<!-- HERO -->
+<section class="hero">
+<div class="hero-content">
+<p class="small-title">
+Luxury Beauty Collection
+</p>
+<h1>
+Enhance Your Natural Beauty
+</h1>
+<p>
+Discover premium skincare and makeup essentials
+crafted for your everyday glow.
+</p>
+<button>
+Shop Collection
+</button>
+</div>
+<div class="hero-image">
+<img src=img/skin.jpg alt="#">
+</div>
+</section>
+<!-- CATEGORIES -->
+<section class="categories">
+<button class="filter active" data-filter="all">
+<i class="fa-solid fa-layer-group"></i>
+All Products
+</button>
+<button class="filter" data-filter="skincare">
+<i class="fa-solid fa-droplet"></i>
+Skincare
+</button>
+<button class="filter" data-filter="makeup">
+<i class="fa-solid fa-palette"></i>
+Makeup
+</button>
+<button class="filter" data-filter="haircare">
+<i class="fa-solid fa-leaf"></i>
+Hair Care
+</button>
+<button class="filter" data-filter="fragrance">
+<i class="fa-solid fa-spray-can-sparkles"></i>
+Fragrance
+</button>
+</section>
+<!-- PRODUCTS -->
+<section class="products">
+<h2 class="section-title">
+Featured Products
+</h2>
+<div class="product-container">
+<!-- PRODUCT 1 -->
+<div class="product-card" data-category="skincare">
+<img src=img/serum.jpg alt="#">
+<div class="product-info">
+<h3>
+<i class="fa-solid fa-droplet"></i>
+Vitamin C Brightening Serum
+</h3>
+<p>
+Radiant skin with lightweight hydration.
+</p>
+<h4>
+$25
+</h4>
+<button class="add-cart">
+<i class="fa-solid fa-cart-shopping"></i>
+Add To Cart
+</button>
+</div>
+</div>
+<!-- PRODUCT 2 -->
+<div class="product-card" data-category="skincare">
+<img src="img/moisturizer.jpg" alt="#">
+<div class="product-info">
+<h3>
+<i class="fa-solid fa-spa"></i>
+Hydra Glow Moisturizer
+</h3>
+<p>
+Deep moisture for soft healthy skin.
+</p>
+<h4>
+$22
+</h4>
+<button class="add-cart">
+<i class="fa-solid fa-cart-shopping"></i>
+Add To Cart
+</button>
+</div>
+</div>
+<!-- PRODUCT 3 -->
+<div class="product-card" data-category="makeup">
+<img src="img/lipstick.jpg" alt="#">
+<div class="product-info">
+<h3>
+<i class="fa-solid fa-heart"></i>
+Velvet Matte Lipstick
+</h3>
+<p>
+Long-lasting luxury color finish.
+</p>
+<h4>
+$18
+</h4>
+<button class="add-cart">
+<i class="fa-solid fa-cart-shopping"></i>
+Add To Cart
+</button>
+</div>
+</div>
+<!-- PRODUCT 4 -->
+<div class="product-card" data-category="makeup">
+<img src="img/foundation.jpg" alt="#">
+<div class="product-info">
+<h3>
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+Flawless Foundation
+</h3>
+<p>
+Smooth coverage with natural finish.
+</p>
+<h4>
+$30
+</h4>
+<button class="add-cart">
+<i class="fa-solid fa-cart-shopping"></i>
+Add To Cart
+</button>
+</div>
+</div>
+<!-- PRODUCT 5 -->
+<div class="product-card" data-category="haircare">
+<img src="img/shampoo.jpg" alt="#">
+<div class="product-info">
+<h3>
+<i class="fa-solid fa-leaf"></i>
+Silk Repair Shampoo
+</h3>
+<p>
+Nourishing care for beautiful hair.
+</p>
+<h4>
+$20
+</h4>
+<button class="add-cart">
+<i class="fa-solid fa-cart-shopping"></i>
+Add To Cart
+</button>
+</div>
+</div>
+<!-- PRODUCT 6 -->
+<div class="product-card" data-category="fragrance">
+<img src=img/perfume.jpg alt="#">
+<div class="product-info">
+<h3>
+<i class="fa-solid fa-spray-can"></i>
+Signature Luxury Perfume
+</h3>
+<p>
+Elegant fragrance for every occasion.
+</p>
+<h4>
+$40
+</h4>
+<button class="add-cart">
+<i class="fa-solid fa-cart-shopping"></i>
+Add To Cart
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- CART SECTION -->
+<section class="cart-section">
+<div class="cart-container">
+<h2>
+Shopping Cart
+</h2>
+<div class="cart-items">
+<!-- Products will appear here using JavaScript -->
+</div>
+<div class="cart-summary">
+<h3>
+Total: $<span id="total-price">0</span>
+</h3>
+<button id="checkout">
+<i class="fa-solid fa-credit-card"></i>
+Checkout
+</button>
+</div>
+</div>
+</section>
+<!-- ABOUT SECTION -->
+<section class="about">
+<div class="about-content">
+<h2>
+About GlowMuse
+</h2>
+<p>
+GlowMuse is a modern beauty destination
+offering premium skincare, makeup and fragrance
+products. We combine quality, elegance and
+beauty essentials to create a luxurious shopping
+experience.
+</p>
+</div>
+</section>
+<!-- CONTACT SECTION -->
+<section class="contact">
+<h2>
+Contact Us
+</h2>
+<form id="contact-form">
+<input 
+type="text"
+placeholder="Full Name"
+required>
+<input 
+type="email"
+placeholder="Email Address"
+required>
+<textarea
+placeholder="Your Message">
+</textarea>
+<button type="submit">
+<i class="fa-solid fa-paper-plane"></i>
+Send Message
+</button>
+</form>
+</section>
+<!-- FOOTER -->
+<footer>
+<div class="footer-logo">
+<i class="fa-solid fa-spa"></i>
+GlowMuse
+</div>
+<div class="footer-links">
+<a href="#">
+Home
+</a>
+<a href="#">
+Products
+</a>
+<a href="#">
+Contact
+</a>
+</div>
+<div class="social-icons">
+<i class="fa-brands fa-instagram"></i>
+<i class="fa-brands fa-facebook"></i>
+<i class="fa-brands fa-pinterest"></i>
+</div>
+<p>
+© 2026 GlowMuse Beauty Store. All Rights Reserved.
+</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
